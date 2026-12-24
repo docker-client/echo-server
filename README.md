@@ -6,6 +6,8 @@ Multi-platform Docker images are available at
 `gesellix/echo-server:<version>`
 with `<version>` matching Git tags/releases on GitHub.
 
+The same images are published to GitHub Packages, as `ghcr.io/docker-client/echo-server:<version>`.
+
 Supported platforms:
 - `linux/amd64`
 - `linux/arm64/v8`
