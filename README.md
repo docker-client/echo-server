@@ -1,12 +1,17 @@
 # echo-server
 
+> [!IMPORTANT]
+> **Deprecated, moved to [docker-client/test-images](https://github.com/docker-client/test-images/tree/main/echo-server).**
+> This repository receives no further updates.
+>
+> New versions are published as `ghcr.io/docker-client/echo-server:<version>`, starting with `2.1.1`.
+> Older versions stay available on the Docker Hub, as `gesellix/echo-server:<version>`.
+
 A cross-platform test server with support for **HTTP/1.1 connection upgrades** and **deterministic scripted responses**.
 
 Multi-platform Docker images are available at
 `gesellix/echo-server:<version>`
 with `<version>` matching Git tags/releases on GitHub.
-
-The same images are published to GitHub Packages, as `ghcr.io/docker-client/echo-server:<version>`.
 
 Supported platforms:
 - `linux/amd64`
